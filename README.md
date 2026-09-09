@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Software Engineering Undergraduate at Curtin University Colombo finishing up my second year. Looking to work in a passionate work place. 
+I'm a Software Engineering Undergraduate at Curtin University Colombo finishing up my Third year. Looking to work in a passionate work place. 
 
 
 ## 🌐 Socials:
