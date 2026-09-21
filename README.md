@@ -150,7 +150,10 @@ Collaboration
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,c,cs,js,html,mysql,bash&perline=8" />
+<img
+  src="https://skillicons.dev/icons?i=java,python,c,cs,js,html,mysql,bash&theme=dark&perline=8"
+  alt="Programming languages"
+/>
 
 </div>
 
@@ -158,7 +161,10 @@ Collaboration
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu&perline=8" />
+<img
+  src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu,redhat,docker&theme=dark&perline=8"
+  alt="Development and systems"
+/>
 
 </div>
 
@@ -166,7 +172,10 @@ Collaboration
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma&perline=8" />
+<img
+  src="https://skillicons.dev/icons?i=selenium,figma,illustrator,photoshop&theme=dark&perline=8"
+  alt="Testing and design"
+/>
 
 <br><br>
 
@@ -450,7 +459,7 @@ My experience outside software development has taught me how to coordinate peopl
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
+<!-- ===================== GITHUB ACTIVITY ===================== -->
 
 <div align="center">
 
@@ -458,17 +467,32 @@ My experience outside software development has taught me how to coordinate peopl
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=DEWWA06&show_icons=true&hide_border=true&bg_color=00000000&title_color=60A5FA&text_color=94A3B8&icon_color=60A5FA&rank_icon=github" height="170"/>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=DEWWA06&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E6EDF3&icon_color=60A5FA&rank_icon=github"
+  height="170"
+  alt="GitHub Statistics"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEWWA06&layout=compact&hide_border=true&bg_color=00000000&title_color=60A5FA&text_color=94A3B8" height="170"/>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEWWA06&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E6EDF3"
+  height="170"
+  alt="Top Languages"
+/>
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=DEWWA06&hide_border=true&background=00000000&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B" />
+<img
+  src="https://streak-stats.demolab.com?user=DEWWA06&hide_border=true&background=0D1117&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E6EDF3&dates=94A3B8&currStreakNum=E6EDF3&sideNums=E6EDF3"
+  alt="GitHub Streak"
+/>
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DEWWA06&bg_color=00000000&color=94A3B8&line=2563EB&point=60A5FA&area=true&hide_border=true" width="95%"/>
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=DEWWA06&bg_color=0D1117&color=E6EDF3&line=2563EB&point=60A5FA&area=true&area_color=172554&hide_border=true"
+  width="95%"
+  alt="GitHub Activity Graph"
+/>
 
 </div>
 
