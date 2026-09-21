@@ -1,21 +1,509 @@
-# 💫 About Me:
-I'm a Software Engineering Undergraduate at Curtin University Colombo finishing up my Third year. Looking to work in a passionate work place. 
+<!-- ===================== HERO ===================== -->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/QfJWjJxk) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/share/1Bk2Wkkuw2/?mibextid=wwXIfr) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/_.devnithx._?igsh=MXJrc2VkdDI3Nml5cA%3D%3D&utm_source=qr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devnitha-dewasinghe-94b917340/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://www.tiktok.com/@_.devnithx._?_r=1&_t=ZS-96cxAM6XS4I) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devnithamethnodh@gmail.com) 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:2563EB&height=220&section=header&text=DEVNITHA%20DEWASINGHE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20PROJECTS&descAlignY=60&descSize=16&descColor=CBD5E1" width="100%"/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=DEWWA06&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=DEWWA06&theme=gruvbox_light&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=DEWWA06&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=DEWWA06&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://github.com/DEWWA06">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Software+Engineering+Undergraduate;Building+software+with+purpose;Requirements+%E2%86%92+Systems+%E2%86%92+Solutions;Engineering+%2B+Project+Thinking+%2B+Leadership" />
+</a>
+
+<br><br>
+
+<a href="https://dewwa06.github.io/website/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/devnitha-dewasinghe-94b917340/">
+<img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA" />
+</a>
+&nbsp;
+<a href="mailto:devnithamethnodh@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=60A5FA" />
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=DEWWA06&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=DEWWA06&icon=4&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ===================== INTRO ===================== -->
+
+<div align="center">
+
+## `> whoami`
+
+</div>
+
+I'm **Devnitha Dewasinghe**, a Software Engineering undergraduate at **Curtin University Colombo**.
+
+I build software projects while exploring the space between **engineering, requirements, systems and people**.
+
+I enjoy taking a problem, understanding what actually needs to be solved, breaking it down into structured requirements and working towards a practical technical solution.
+
+<br>
+
+<div align="center">
+
+```text
+        PROBLEM
+           │
+           ▼
+     REQUIREMENTS
+           │
+           ▼
+     SYSTEM DESIGN
+           │
+           ▼
+       SOFTWARE
+           │
+           ▼
+        DELIVERY
+```
+
+</div>
+
+---
+
+<!-- ===================== CURRENT FOCUS ===================== -->
+
+<div align="center">
+
+## `CURRENT FOCUS`
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="180">
+
+### ⚙️
+**Software**
+
+Development  
+Systems  
+Application Logic
+
+</td>
+
+<td align="center" width="180">
+
+### ◇
+**Systems**
+
+Requirements  
+UML  
+Architecture
+
+</td>
+
+<td align="center" width="180">
+
+### ◌
+**Projects**
+
+Agile  
+Scrum  
+Planning
+
+</td>
+
+<td align="center" width="180">
+
+### ◎
+**People**
+
+Leadership  
+Stakeholders  
+Collaboration
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+`SOFTWARE ENGINEERING` &nbsp; × &nbsp; `PROJECT COORDINATION`  
+`BUSINESS ANALYSIS` &nbsp; × &nbsp; `SYSTEM DESIGN`  
+`REQUIREMENTS` &nbsp; × &nbsp; `LEADERSHIP`
+
+</div>
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+<div align="center">
+
+## `TECH STACK`
+
+</div>
+
+### Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,c,cs,js,html,mysql,bash&perline=8" />
+
+</div>
+
+### Development & Systems
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu&perline=8" />
+
+</div>
+
+### Project & Design
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=figma&perline=8" />
+
+<br><br>
+
+`Jira` &nbsp; `Confluence` &nbsp; `Draw.io` &nbsp; `Miro` &nbsp; `Lucidchart`
+
+</div>
+
+---
+
+<!-- ===================== FEATURED PROJECTS ===================== -->
+
+<div align="center">
+
+## `FEATURED PROJECTS`
+
+<sub>A few projects that represent how I approach engineering.</sub>
+
+</div>
+
+<br>
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### ⬡ Magic Square System
+
+**Multithreaded C system developed for Operating Systems.**
+
+A command-line system focused on validating magic squares through a multithreaded implementation.
+
+**Built with**
+
+`C` `POSIX Threads` `Make`
+
+**Demonstrates**
+
+Multithreading · Process coordination · Systems programming
+
+<br>
+
+<a href="https://github.com/DEWWA06/Magic-Square-System">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### ⬡ Student Records System
+
+**Java-based university student records application.**
+
+A structured application focused on student information and application logic.
+
+**Built with**
+
+`Java`
+
+**Demonstrates**
+
+Application logic · Data management · Object-oriented development
+
+<br>
+
+<a href="https://github.com/DEWWA06/University-Student-Records-System">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### ⬡ Data Structures & Algorithms
+
+**Java implementations of core data structures and algorithms.**
+
+A collection of implementations developed while working through fundamental DSA concepts.
+
+**Built with**
+
+`Java`
+
+**Demonstrates**
+
+Data structures · Algorithms · Problem solving
+
+<br>
+
+<a href="https://github.com/DEWWA06/Data-Structures-and-Algorithms">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### ⬡ Selenium Testing
+
+**Automated software testing project.**
+
+A collaborative testing project focused on automated verification using Selenium.
+
+**Built with**
+
+`Java` `Selenium` `GitHub`
+
+**Demonstrates**
+
+Automation · Functional testing · Regression testing
+
+<br>
+
+<a href="https://github.com/DEWWA06/SET-Group-project">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### ⬡ Personal Portfolio
+
+**My digital engineering portfolio.**
+
+A personal website bringing together my work, experience and technical interests.
+
+**Built with**
+
+`HTML` `CSS` `JavaScript`
+
+<br>
+
+<a href="https://dewwa06.github.io/website/">
+<img src="https://img.shields.io/badge/LIVE_SITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://github.com/DEWWA06/website">
+<img src="https://img.shields.io/badge/SOURCE-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### ⬡ More in Development
+
+I'm continuously building and refining projects across:
+
+`Software Engineering`  
+`Systems`  
+`Testing`  
+`Project Management`  
+`Web Development`
+
+<br>
+
+<a href="https://github.com/DEWWA06?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+</table>
+
+---
+
+<!-- ===================== EXPERIENCE ===================== -->
+
+<div align="center">
+
+## `PROFESSIONAL JOURNEY`
+
+</div>
+
+### `2026` · Innov8 Fusion
+
+**Software Sales Intern**
+
+Worked at the intersection of business requirements and technical solutions.
+
+- Engaged with executive and C-level stakeholders
+- Gathered and discussed software requirements
+- Explored custom software solutions
+- Worked around API integrations and automation
+- Connected business requirements with technical possibilities
+- Worked alongside software engineering teams
+- Developed exposure to the software development lifecycle
+- Supported client onboarding and solution presentations
+
+```text
+BUSINESS  ──────►  REQUIREMENTS  ──────►  TECHNOLOGY  ──────►  DELIVERY
+```
+
+---
+
+### `2025 – 2026` · La Trobe University Colombo
+
+**Intern · Student Records, Marketing & Social Media**
+
+Experience across student records, administrative workflows, marketing, digital communication and student engagement.
+
+---
+
+### `2024 – 2025` · Curtin University Colombo
+
+**Intern · Student Records & Marketing**
+
+Experience across student records, administrative workflows, record management, communication, marketing coordination and campaign support.
+
+---
+
+<!-- ===================== BEYOND THE CODE ===================== -->
+
+<div align="center">
+
+## `BEYOND THE CODE`
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=94A3B8&center=true&vCenter=true&width=700&lines=Software+is+built+by+people.;Leadership+shapes+how+teams+build.;Communication+is+part+of+engineering." />
+
+</div>
+
+<br>
+
+My experience outside software development has taught me how to coordinate people, organise projects, communicate with stakeholders and take responsibility for outcomes.
+
+**Leadership & collaboration**
+
+`Rugby Captaincy` · `Curtin Colombo Student Guild` · `Sports Committee` · `Social Impact Club` · `Event Organisation` · `Team Coordination`
+
+---
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+
+<div align="center">
+
+## `CERTIFICATIONS`
+
+</div>
+
+<table align="center">
+<tr>
+<td>Red Hat RH124</td>
+<td>Red Hat System Administration I</td>
+</tr>
+<tr>
+<td>Red Hat RH134</td>
+<td>Red Hat System Administration II</td>
+</tr>
+<tr>
+<td>STEMLINK</td>
+<td>Project Management & Business Analysis Boot Camp 2.0</td>
+</tr>
+<tr>
+<td>PMI</td>
+<td>Project Management Foundations</td>
+</tr>
+<tr>
+<td>PMI</td>
+<td>Microsoft Loop: AI-Enhanced Project Management</td>
+</tr>
+<tr>
+<td>Virtusa</td>
+<td>AI & Computer Vision Workshop</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+<div align="center">
+
+## `GITHUB ACTIVITY`
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=DEWWA06&show_icons=true&hide_border=true&bg_color=00000000&title_color=60A5FA&text_color=94A3B8&icon_color=60A5FA&rank_icon=github" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEWWA06&layout=compact&hide_border=true&bg_color=00000000&title_color=60A5FA&text_color=94A3B8" height="170"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=DEWWA06&hide_border=true&background=00000000&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B" />
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DEWWA06&bg_color=00000000&color=94A3B8&line=2563EB&point=60A5FA&area=true&hide_border=true" width="95%"/>
+
+</div>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+<div align="center">
+
+## `LET'S CONNECT`
+
+<br>
+
+<a href="https://github.com/DEWWA06">
+<img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/devnitha-dewasinghe-94b917340/">
+<img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
+</a>
+
+<a href="https://dewwa06.github.io/website/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=60A5FA"/>
+</a>
+
+<a href="mailto:devnithamethnodh@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=60A5FA"/>
+</a>
+
+<br><br>
+
+<sub>Colombo, Sri Lanka · Building, learning and shipping.</sub>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0F172A&height=120&section=footer" width="100%"/>
+
+</div>
